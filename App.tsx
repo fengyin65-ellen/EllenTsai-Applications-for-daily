@@ -333,6 +333,7 @@ function App() {
                 onTypeChange={(type) => { if (type === 'OUT') setActiveTab('out'); }}
                 selectedYear={filter.year}
                 selectedMonth={filter.month}
+                inventoryStatus={globalInventoryStatus}
               />
               <TransactionList 
                 transactions={filteredTransactions.filter(t => t.type === 'IN' || t.type === 'RETURN_IN')} 
