@@ -1,0 +1,5 @@
+{
+  "name": "InventoryMaster",
+  "description": "A comprehensive inventory management system tracking purchases, sales, and stock levels with Excel integration and AI-powered insights.",
+  "requestFramePermissions": []
+}
